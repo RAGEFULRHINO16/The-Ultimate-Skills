@@ -1,0 +1,11 @@
+{
+  "name": "self-command",
+  "version": "1.0.3",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "selfCommand": {
+      "command": "node",
+      "args": ["${extensionPath}${/}dist${/}self_command.js"]
+    }
+  }
+}
